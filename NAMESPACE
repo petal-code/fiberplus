@@ -16,9 +16,12 @@ export(offspring_function_hcw)
 export(r0_direct_multiplier)
 export(r0_funeral_multiplier)
 export(solve_baseline_risk_for_r0)
-importFrom(stats,pgamma)
-importFrom(stats,qgamma)
-importFrom(stats,rbinom)
-importFrom(stats,rgamma)
-importFrom(stats,rnbinom)
-importFrom(stats,runif)
+export(summarise_output)
+importFrom(stats,
+  pgamma,
+  qgamma,
+  rbinom,
+  rgamma,
+  rnbinom,
+  runif
+)
