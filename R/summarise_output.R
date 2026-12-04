@@ -1,3 +1,14 @@
+#' Summarise outbreak simulation output
+#'
+#' Summarises cases, outcomes, timing, and contact data from a
+#' `branching_process_main()` result.
+#'
+#' @param tdf The simulation transmission tree.
+#' @param subset Which rows to summarise: `"realised_subset"` or `"total_tdf"`.
+#' @param sim_info Optional `sim_info` list returned by `branching_process_main()`.
+#' @param contact_log Optional contact log returned by `branching_process_main()`.
+#' @return A list of summary statistics.
+#' @export
 summarise_output <- function(
     tdf,
     subset      = "realised_subset",

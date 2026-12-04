@@ -1,4 +1,4 @@
-Package: fiber
+Package: fiberplus
 Type: Package
 Title: What the Package Does (Title Case)
 Version: 0.1.0
@@ -18,4 +18,4 @@ Suggests:
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.0
